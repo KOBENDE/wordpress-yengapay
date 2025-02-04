@@ -1,4 +1,4 @@
-# WordPress (WooCommerce) YengaPay Plugin
+# YengaPay Plugin
 
 A WordPress plugin that integrates YengaPay payment gateway with WooCommerce, allowing customers to pay using local mobile money payment systems.
 
@@ -108,6 +108,10 @@ For support:
 - Visit [YengaPay website](https://yengapay.com/)
 - Contact YengaPay support team
 - Check WordPress plugin documentation
+
+## License
+
+This plugin is licensed under GPL v2 or later.
 
 ## Credits
 
