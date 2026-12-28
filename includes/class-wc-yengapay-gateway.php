@@ -112,7 +112,7 @@ class WC_YengaPay_Gateway extends WC_Payment_Gateway {
 	 * @return bool
 	 */
     public function is_available() {
-        return true;
+        return parent::is_available();
     }
 
 	    /**
@@ -193,7 +193,6 @@ class WC_YengaPay_Gateway extends WC_Payment_Gateway {
             'body' => json_encode($payment_data),
             'method' => 'POST',
             'timeout' => 60,
-            'sslverify' => false,
             'blocking' => true,
             'httpversion' => '1.1',
             'redirection' => 5

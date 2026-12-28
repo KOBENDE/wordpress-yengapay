@@ -1,8 +1,8 @@
 === YengaPay ===
 Contributors: Kreezus
 Tags: payment gateway, woocommerce, mobile money, yengapay, west africa
-Tested up to: 6.7
-Stable tag: 1.0.0
+Tested up to: 7.2
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -82,10 +82,17 @@ The plugin automatically handles payment notifications through webhooks, updatin
 
 == Changelog ==
 
+= 1.0.1 =
+* Security hardening for YengaPay API requests
+* Fix: the "Enable/Disable" setting is now respected at checkout
+
 = 1.0.0 =
 * Initial release
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Security update. After updating, make sure YengaPay is enabled in WooCommerce > Settings > Payments, otherwise it will no longer appear at checkout.
 
 = 1.0.0 =
 Initial release of YengaPay for WooCommerce

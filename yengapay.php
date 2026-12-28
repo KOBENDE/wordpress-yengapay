@@ -4,7 +4,7 @@
  * Plugin URI: https://yengapay.com/
  * Author: Kreezus
  * Description: This plugin allows for local mobile money payment systems.
- * Version: 1.0.0
+ * Version: 1.0.1
  * License: GPL v2 or later
  * License URI: http://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain: yengapay
