@@ -304,7 +304,7 @@ class WC_YengaPay_Gateway extends WC_Payment_Gateway {
                 case 'DONE':
                     if ($order->get_status() === 'pending' || $order->get_status() === 'on-hold') {
                         $order->payment_complete();
-                        $transaction_id = isset($data['id']) ? $data['id'] : 'N/A';
+                        $transaction_id = isset($data['transId']) ? $data['transId'] : (isset($data['id']) ? $data['id'] : 'N/A');
                         $order->add_order_note(
                             sprintf(
                                 __('Paiement YengaPay confirmé. ID Transaction: %s', 'yengapay'),
