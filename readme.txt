@@ -86,6 +86,7 @@ The plugin automatically handles payment notifications through webhooks, updatin
 * Security hardening for YengaPay API requests
 * Fix: the "Enable/Disable" setting is now respected at checkout
 * Fix: the YengaPay transaction ID is now saved on the order
+* The YengaPay transaction ID is shown on the order screen
 
 = 1.0.0 =
 * Initial release

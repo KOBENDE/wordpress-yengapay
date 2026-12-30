@@ -24,6 +24,7 @@ add_action( 'plugins_loaded', 'yengapay_payment_init', 11 );
 add_filter( 'woocommerce_payment_gateways', 'yengapay_register_gateway' );
 add_filter( 'woocommerce_currencies', 'yengapay_register_xof_currency' );
 add_filter( 'woocommerce_currency_symbol', 'yengapay_register_xof_symbol', 10, 2 );
+add_action( 'woocommerce_admin_order_data_after_order_details', 'yengapay_admin_order_transaction_id' );
 
 function yengapay_payment_init() {
     if( class_exists( 'WC_Payment_Gateway' ) ) {
@@ -47,4 +48,15 @@ function yengapay_register_xof_symbol( $currency_symbol, $currency ) {
         $currency_symbol = 'FCFA';
     }
     return $currency_symbol;
+}
+
+function yengapay_admin_order_transaction_id( $order ) {
+    if ( ! $order instanceof WC_Order || $order->get_payment_method() !== 'yengapay' ) {
+        return;
+    }
+    $transaction_id = $order->get_transaction_id();
+    if ( $transaction_id === '' ) {
+        return;
+    }
+    echo '<p class="form-field form-field-wide"><strong>' . esc_html__( 'Trans ID YengaPay:', 'yengapay' ) . '</strong> ' . esc_html( $transaction_id ) . '</p>';
 }
